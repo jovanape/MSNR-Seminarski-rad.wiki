@@ -3,8 +3,9 @@
 ### Jana
 - [x] Osnovna namena programskog jezika, svrha i mogućnosti
 - [x] Iteratori
-- [x] Funkcionalna paradigma - uvod
+- [x] Funkcionalna paradigma
 - [x] Paradigme i koncepti - uvod
+- [x] Apstrakt
 
 ### Jovana
 - [x] Funkcije
